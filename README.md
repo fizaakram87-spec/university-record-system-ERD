@@ -1,4 +1,4 @@
-##university-record-system-ERD
+#university-record-system-ERD
 
 This project contains the Entity Relationship Diagram (ERD/EERD) for a centralized National University Record System designed to manage academic data of universities across Pakistan.
 
